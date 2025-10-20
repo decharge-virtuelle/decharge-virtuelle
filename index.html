@@ -1,0 +1,141 @@
+<!DOCTYPE html><html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Décharge Virtuelle — Transforme ce qui semble perdu en puissance créative et en énergie positive.">
+<title>Décharge Virtuelle — Version Finale</title>
+<style>
+:root {
+  --accent: #f57f17;
+  --accent-2: #ffb74d;
+  --bg: #f9f9f9;
+  --card: #ffffff;
+  --muted: #666;
+  --radius: 12px;
+  --maxw: 1100px;
+}
+* {margin:0; padding:0; box-sizing:border-box; font-family:Arial, sans-serif;}
+body {background:var(--bg); color:#222; line-height:1.5;}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:20px;}
+header{background:linear-gradient(90deg,var(--accent-2),#fff59d);padding:20px;border-radius:16px;margin-bottom:12px;display:flex;align-items:center;justify-content:space-between;}
+header h1{color:var(--accent); font-size:1.8rem;}
+header p{color:var(--muted); font-size:0.95rem;}
+nav a{margin:0 10px; text-decoration:none; color:#222; font-weight:bold; padding:6px 10px; border-radius:8px; transition:0.3s;}
+nav a:hover{background:rgba(0,0,0,0.05);}
+.hamburger{display:none; background:none; border:0; cursor:pointer;}
+section{margin:26px 0;padding:22px;background:var(--card);border-radius:14px;box-shadow:0 6px 20px rgba(0,0,0,0.04);opacity:0; transform:translateY(20px); transition:all 0.6s ease-out;}
+section.visible{opacity:1; transform:translateY(0);}
+section h2, section h3{color:var(--accent); margin-bottom:12px;}
+p{margin-bottom:12px;}
+.btn{display:inline-block;padding:12px 18px;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;border-radius:10px;transition:0.3s;}
+.btn:hover{background:var(--accent-2);transform:translateY(-2px);box-shadow:0 4px 12px rgba(0,0,0,0.2);}
+.section-grid{display:grid;grid-template-columns:1fr 360px;gap:20px;align-items:start;}
+.section-image{width:100%;height:220px;object-fit:cover;border-radius:10px;transition:transform 0.4s ease, box-shadow 0.4s ease;}
+.section-image:hover{transform:scale(1.03); box-shadow:0 8px 25px rgba(0,0,0,0.15);}
+.testimonials{display:flex;flex-direction:column;gap:12px;}
+.testi{background:linear-gradient(180deg,#fff,#fff);padding:12px;border-radius:10px;border-left:4px solid var(--accent-2);}
+.testi p{margin-bottom:6px;}
+.testi span{color:var(--muted);font-size:0.9rem;}
+.advice-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;}
+.advice{padding:12px;border-radius:10px;background:linear-gradient(180deg,#fff,#fffbf0);box-shadow:0 4px 12px rgba(0,0,0,0.03);}
+.advice h4{margin-bottom:6px;color:#b25600;}
+.contact-grid{display:grid;grid-template-columns:1fr 320px;gap:18px;}
+form input, form textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #e6e6e6;margin-bottom:10px;}
+.contact-section{background:linear-gradient(90deg,#fff59d,#fff3e0);padding:20px;border-radius:14px;}
+footer{margin-top:12px;padding:18px;text-align:center;border-radius:12px;background:linear-gradient(90deg,var(--accent),#f06202);color:#fff;}
+footer a{color:#fff;text-decoration:underline;}
+@media(max-width:900px){.section-grid,.contact-grid,.advice-grid{grid-template-columns:1fr}.hamburger{display:block} nav a{display:none}}
+.svg-icon{width:20px;height:20px;vertical-align:middle;margin-right:6px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>Décharge Virtuelle</h1>
+<p>Transforme ce qui semble perdu en puissance créative</p>
+<nav>
+<a href="#accueil">Accueil</a>
+<a href="#coaching">Coaching</a>
+<a href="#atelier">Atelier</a>
+<a href="#affiliation">Affiliation</a>
+<a href="#formations">Formations</a>
+<a href="#liberation">Espace Libération</a>
+<a href="#contact">Contact</a>
+</nav>
+</header><!-- Accueil --><section id="accueil">
+<h2>Libère ton énergie</h2>
+<p>Bienvenue sur <strong>Décharge Virtuelle</strong>. Ici, on transforme l’oubli en opportunité et la pause en action. Parcours nos services et reprends ton énergie.</p>
+<a href="#coaching" class="btn">Découvrir le coaching</a>
+</section><!-- Coaching --><section id="coaching" class="section-grid">
+<div>
+<h3>Rallume ton étincelle</h3>
+<p>Accompagnement individuel pour transformer tes doutes en plan d’action.</p>
+<p><a class="btn" href="https://t.me/dechargevirtuelle"><svg class="svg-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0C5.37 0 0 5.37 0 12s5.37 12 12 12 12-5.37 12-12S18.63 0 12 0zM17.53 7.47l-1.41 6.66c-.11.49-.39.61-.79.38l-2.19-1.61-1.06 1.02c-.12.12-.22.22-.44.22l.63-2.86 5.18-4.69c.23-.21-.05-.33-.36-.12z"></path></svg>Rejoins-moi sur Telegram 💬</a></p>
+</div>
+<div><img src="images/coaching.jpg" alt="Coaching Décharge Virtuelle" class="section-image">
+<div class="testimonials" style="margin-top:12px"><div class="testi"><p>“Grâce au coaching, j’ai transformé un vieux projet en activité rentable.”</p><span>- Amina, 31 ans</span></div></div>
+</div>
+</section><!-- Atelier --><section id="atelier">
+<h3>Atelier — Recyclage Mental</h3>
+<p>Des conseils pratiques pour recycler tes idées et retrouver de la clarté.</p>
+<div class="advice-grid" style="margin-top:12px">
+<div class="advice"><h4>Conseil 1 — Liste & Sélection</h4><p>Fais la liste de toutes tes idées inachevées. Choisis 1 à 3 idées qui te donnent encore de l’élan.</p></div>
+<div class="advice"><h4>Conseil 2 — Prototype rapide</h4><p>Crée une version simple pour tester l’idée rapidement, l’objectif est la preuve de concept.</p></div>
+<div class="advice"><h4>Conseil 3 — Fractionne</h4><p>Découpe ton projet en petites tâches pour maintenir l’énergie et célébrer chaque victoire.</p></div>
+<div class="advice"><h4>Conseil 4 — Recyclage créatif</h4><p>Réutilise ce que tu as déjà produit (notes, brouillons) pour accélérer le lancement.</p></div>
+</div>
+<p>Envie d’un atelier guidé ? <a href="#contact">Contacte-moi</a></p>
+</section><!-- Affiliation --><section id="affiliation">
+<h3>Transforme tes clics en énergie</h3>
+<div style="margin-top:12px">
+<p><strong>1- Complément alimentaire</strong> — Boost naturel pour ton énergie quotidienne. <a href="https://lavaslim.co/#aff=Marie111" class="btn">Découvrir</a></p>
+<p><strong>2- Pack de grossesse zen ebooks</strong> — Guide complet pour un bien-être serein. <a href="https://www.checkout-ds24.com/redir/627027/Marie111/" class="btn">Découvrir</a></p>
+<p><strong>3- Bibliothèque d'image IA</strong> — Accède à des milliers d’images libres. <a href="https://www.digistore24.com/redir/554650/Marie111/" class="btn">Découvrir</a></p>
+<p><strong>4- 54 vidéos HD sur sciences (MP4)</strong> — Contenu éducatif de qualité. <a href="https://www.digistore24.com/redir/572628/Marie111/" class="btn">Découvrir</a></p>
+<p><strong>5- 8000 graphiques animés en solde</strong> — Ressources graphiques pour tes projets. <a href="https://www.digistore24.com/redir/573184/Marie111/" class="btn">Découvrir</a></p>
+<p><strong>6- Projet perte de poids</strong> — Transforme ton corps et ton énergie. <a href="https://www.digistore24.com/redir/623063/Marie111/" class="btn">Découvrir</a></p>
+<p><strong>7- MegaPack 125 ebooks</strong> — Ressources variées pour apprendre et créer. <a href="https://www.digistore24.com/redir/623063/Marie111/" class="btn">Découvrir</a></p>
+<p><strong>8- Guide trafic flow ebooks</strong> — Optimise ton audience et tes conversions. <a href="https://traficflow-ds24.systeme.io/#aff=Marie111" class="btn">Découvrir</a></p>
+<p><strong>9- Marketing sur X ebooks</strong> — Maîtrise les stratégies digitales efficaces. <a href="https://www.checkout-ds24.com/redir/587727/Marie111/" class="btn">Découvrir</a></p>
+</div>
+</section><!-- Formations --><section id="formations" class="section-grid">
+<div>
+<h3>Apprends à créer ton propre courant</h3>
+<p>Apprends à canaliser ton énergie vers ce qui te propulse. Formations pour débutants et avancés.</p>
+<a href="#contact" class="btn">Voir les formations</a>
+</div>
+<div><img src="images/formation.jpg" alt="Formations Décharge Virtuelle" class="section-image"></div>
+</section><!-- Espace Libération --><section id="liberation">
+<h3>Espace Libération</h3>
+<p>Dépose ce qui pèse, raconte ce que tu reconstruis, inspire ceux qui doutent.</p>
+<div class="testimonials" style="margin-top:12px">
+<div class="testi"><p>“Écrire ici m’a permis de débloquer mon énergie créative.”</p><span>- Karim, 28 ans</span></div>
+<div class="testi"><p>“Un espace où mes idées oubliées ont enfin pris vie.”</p><span>- Sophie, 35 ans</span></div>
+</div>
+<a href="#contact" class="btn" style="margin-top:12px; display:inline-block;">Partage ton expérience</a>
+</section><!-- Contact --><section id="contact" class="contact-section">
+<h3>Branche-toi</h3>
+<p>Chaque message est une nouvelle étincelle — contacte-moi et rallumons ton énergie !</p>
+<div class="contact-grid">
+<div>
+<a class="btn" href="https://chat.whatsapp.com/H1OouWEJ8g0AigJI83Fw8v?mode=wwc"><svg class="svg-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0C5.37 0 0 5.37 0 12s5.37 12 12 12 12-5.37 12-12S18.63 0 12 0zm5.1 16.8l-1.5-0.44c-0.25-0.07-0.5-0.03-0.71 0.11l-1.01 0.7c-0.38 0.26-0.88 0.05-1.03-0.36l-0.62-1.5c-0.15-0.41-0.54-0.68-0.96-0.68H10c-0.55 0-1-0.45-1-1v-1.2c0-0.55 0.45-1 1-1h0c0.55 0 1 0.45 1 1v0.22c0 0.28 0.22 0.5 0.5 0.5h0.22c0.28 0 0.5-0.22 0.5-0.5v-0.22c0-0.55-0.45-1-1-1h-0.22c-0.55 0-1 0.45-1 1v1.2c0 0.55 0.45 1 1 1h1.2c0.55 0 1 0.45 1 1v0.4c0 0.55-0.45 1-1 1h-0.4c-0.55 0-1-0.45-1-1v-0.28c0-0.28-0.22-0.5-0.5-0.5h-0.22c-0.28 0-0.5 0.22-0.5 0.5v0.22c0 0.55 0.45 1 1 1h0.22c0.55 0 1-0.45 1-1v-1.2c0-0.55-0.45-1-1-1h-1.2c-0.55 0-1-0.45-1-1v-0.4c0-0.55 0.45-1 1-1h0.4c0.55 0 1 0.45 1 1v0.28c0 0.28 0.22 0.5 0.5 0.5h0.22c0.28 0 0.5-0.22 0.5-0.5v-0.22c0-0.55-0.45-1-1-1h-0.22c-0.55 0-1 0.45-1 1v1.2c0 0.55 0.45 1 1 1h1.2c0.55 0 1 0.45 1 1v0.4c0 0.55-0.45 1-1 1h-0.4c-0.55 0-1-0.45-1-1v-0.28c0-0.28-0.22-0.5-0.5-0.5h-0.22c-0.28 0-0.5 0.22-0.5 0.5v0.22c0 0.55 0.45 1 1 1h0.22c0.55 0 1-0.45 1-1v-1.2c0-0.55-0.45-1-1-1z"></path></svg> Rejoins le groupe WhatsApp</a>
+<p style="margin-top:10px;"><a class="btn" href="mailto:mndonoemini@gmail.com">💌 Écris-moi</a></p>
+</div>
+</div>
+</section><footer>
+<p>&copy; 2025 Décharge Virtuelle | <a href="#">Mentions légales</a></p>
+</footer>
+</div>
+<script>
+const sections = document.querySelectorAll('section');
+const observer = new IntersectionObserver(entries => {
+entries.forEach(entry => {
+if(entry.isIntersecting){
+entry.target.classList.add('visible');
+}
+});
+},{ threshold: 0.1 });
+sections.forEach(section => observer.observe(section));
+</script>
+</body>
+</html>
